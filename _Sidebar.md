@@ -1,4 +1,4 @@
 ##mylo
 
-[[Home]]  
-[[Notes]]
+- [[Home]]
+- [[Notes]]

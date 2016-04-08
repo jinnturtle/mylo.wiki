@@ -1,6 +1,7 @@
 #TODO
 - Make the time getting function flexible and rename to getTime();
 - Test the `windows_test` branch on linux and merge if same code works fine.
+- Create automated compilation scripts for windows and linux and place into separate (win/linux) folders.
 - word-wrap the input line to get rid of the 80chars limit nonsense.
 
 #####Later

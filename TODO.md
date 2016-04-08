@@ -9,4 +9,4 @@
 - suggested name for new software `MYLO2`, `YOLO`, `PROLOG2`, `LOGOS`...
 
 #####Fork
-- make a ncurses version for linux of the united software.
+- make an ncurses version for linux of the united software.

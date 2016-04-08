@@ -1,4 +1,4 @@
-##mylo
+##mylo wiki
 
 - [[Home]]
 - [[Notes]]

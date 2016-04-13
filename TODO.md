@@ -10,4 +10,4 @@
 #####Later
 - [ ] merge with project "prolog" into a program that would be more flexible and could both serve as a pure logger/diary and a lightweight project management software with sessions and time logging for separate projects + kanban board.
 - [ ] suggested name for new software `MYLO2`, `YOLO`, `PROLOG2`, `LOGOS`...
-- [ ] make an ncurses version for linux of the united software.
+- [ ] make an ncurses version of the united software.
